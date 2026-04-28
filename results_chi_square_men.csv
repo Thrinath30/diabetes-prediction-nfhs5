@@ -1,0 +1,5 @@
+Variable,Chi-Square (χ²),df,p-value,Cramér's V,Effect Size,Decision
+Age Group,14.97,3,0.0018,0.0193,Weak,✅ Significant
+Wealth Index,4.96,4,0.291,0.0111,Weak,❌ Not Significant
+Residence,0.39,1,0.531,0.0031,Weak,❌ Not Significant
+Education,11.06,3,0.0114,0.0165,Weak,✅ Significant

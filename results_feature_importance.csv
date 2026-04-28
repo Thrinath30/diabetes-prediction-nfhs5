@@ -1,0 +1,9 @@
+Feature,RF Importance,XGB Importance,RF Rank,XGB Rank
+wealth_index,0.4184,0.4647,1,1
+residence,0.1945,0.2963,2,2
+education,0.086,0.047,3,4
+bmi,0.0848,0.0346,4,6
+weight,0.08,0.0336,5,7
+systolic_bp,0.0687,0.0357,6,5
+age,0.0507,0.0312,7,8
+blood_glucose,0.0167,0.0568,8,3

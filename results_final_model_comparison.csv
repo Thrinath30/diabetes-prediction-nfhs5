@@ -1,0 +1,14 @@
+Metric,Logistic Regression,Random Forest,XGBoost
+ROC-AUC (Hold-out),0.5824,0.5843,0.5824
+ROC-AUC (CV Mean),0.5841,0.5849,0.5847
+ROC-AUC (CV Std),0.0012,0.0015,0.0016
+Average Precision,0.5011,0.5029,0.5015
+Accuracy,0.5764,0.5568,0.5563
+Precision (Diabetic),0.5279,0.4931,0.4926
+Recall (Diabetic),0.2692,0.5912,0.5815
+F1-Score (Diabetic),0.3566,0.5377,0.5334
+Specificity,0.8139,0.5302,0.5369
+True Positives,9696,21294,20944
+False Negatives,26321,14723,15073
+True Negatives,37913,24698,25009
+False Positives,8671,21886,21575
